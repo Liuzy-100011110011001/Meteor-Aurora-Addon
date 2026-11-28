@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "com.aurora.addon.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientWorldAccessor",
+    "PlayerInventoryAccessor",
+    "EndHeightLayerMixin",
+    "ClientPlayNetworkHandlerMixin",
+    "ChatHudMixin",
+    "ChatHudAccessor",
+    "WTextBoxAccessor",
+    "PlayerListEntryMixin",
+    "PlayerListHudMixin",
+    "PlayerListEntryInvoker",
+    "ClientPlayerEntityAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

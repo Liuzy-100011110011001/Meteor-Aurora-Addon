@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "aurora",
+  "version": "${version}",
+  "name": "Aurora",
+  "description": "Aurora addon for Meteor Client.",
+  "authors": [
+    "n_lzy"
+  ],
+  "contact": {
+    "sources": ""
+  },
+  "icon": "assets/template/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.aurora.addon.Aurora"
+    ]
+  },
+  "mixins": [
+    "aurora.mixins.json"
+  ],
+  "custom": {
+    "meteor-client:color": "0,255,170",
+    "modmenu": {
+      "parent": {
+        "id": "meteor-client"
+      }
+    }
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": ["${mc_version}"],
+    "meteor-client": "*"
+  }
+}
